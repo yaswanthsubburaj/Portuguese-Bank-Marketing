@@ -91,7 +91,7 @@ The model identifies approximately 59.8% of actual subscribers, with approximate
 portuguese-bank-marketing/
 ├── README.md
 ├── requirements.txt
-├── PRCP-1000-Portuguese-Bank-Marketing.ipynb
+├── Portuguese-Bank-Marketing.ipynb
 ├── bank-additional-full.csv          
 └── bank\_marketing\_xgb.pkl            
 ```
